@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KBÜ Not Hesaplayıcı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1 class="title">📘 KBÜ Not Hesaplayıcı</h1>
+        <p class="desc">Vize – Final/Bütünleme hesaplama aracı</p>
+
+        <div class="card">
+
+            <div class="form-group">
+                <label>Yıl İçi / Vize (0–100)</label>
+                <input type="number" id="yilIci" placeholder="Örn: 70">
+            </div>
+
+            <div class="form-group">
+                <label>Final (0–100)</label>
+                <input type="number" id="final" placeholder="Örn: 60">
+            </div>
+
+            <div class="form-group">
+                <label>Bütünleme (opsiyonel)</label>
+                <input type="number" id="butunleme" placeholder="Örn: 55">
+            </div>
+
+            <div class="form-group checkbox">
+                <label><input type="checkbox" id="devamsiz"> Devamsızım (F1)</label>
+            </div>
+
+            <div class="form-group">
+                <label>Sınava girdiniz mi?</label>
+                <select id="sinavaGirdi">
+                    <option value="evet">Evet</option>
+                    <option value="hayir">Hayır (F2)</option>
+                </select>
+            </div>
+
+            <div class="buttons">
+                <button class="btn hesapla" onclick="hesapla()">HESAPLA</button>
+                <button class="btn sifirla" onclick="sifirla()">SIFIRLA</button>
+            </div>
+        </div>
+
+        <div id="sonucCard" class="result-card hidden">
+            <h2>📊 Sonuç</h2>
+            <p><strong>Başarı Notu:</strong> <span id="basariNotu"></span></p>
+            <p><strong>Harf Notu:</strong> <span id="harfNotu"></span></p>
+            <p><strong>Durum:</strong> <span id="durum"></span></p>
+            <p><strong>Açıklama:</strong> <span id="aciklama"></span></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
